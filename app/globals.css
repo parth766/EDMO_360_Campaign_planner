@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --border: #e6e2da;
+  --text: #1c2434;
+  --muted: #646c7a;
+  --navy: #1b2a4a;
+  --accent: #b95732;
+  --green: #1f6e4a;
+  --red: #b42318;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Gentle focus ring matching the Connected University navy palette */
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 2px solid rgba(27, 42, 74, 0.35);
+  outline-offset: 2px;
+}
